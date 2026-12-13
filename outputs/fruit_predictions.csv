@@ -1,0 +1,15 @@
+instance_id,bbox_x,bbox_y,bbox_w,bbox_h,predicted_label,confidence,hsv_h_circ_mean,hsv_s_mean,lab_a_median,lab_b_median,circularity,solidity,rule_reason,shape_note
+1,175,24,65,67,APPLE,0.9502,7.85,148.95,159.0,161.0,0.8226,0.9677,"red_cue(H=7.9, B=161)",clean_round_shape
+2,215,35,117,133,ORANGE,0.8388,16.37,211.30,146.0,199.0,0.4166,0.7378,"orange_cue(H=16.4, S=211, B=199)",low_solidity(0.74)
+3,392,80,74,76,ORANGE,0.9698,18.36,231.71,152.0,200.0,0.8848,0.9857,"orange_cue(H=18.4, S=232, B=200)",clean_round_shape
+4,81,82,71,75,APPLE,0.9408,31.78,155.36,110.0,184.0,0.8774,0.9799,"green_cue(H=31.8, A=110)",clean_round_shape
+5,312,89,77,66,APPLE,0.9314,31.03,150.69,111.0,182.0,0.7875,0.9559,"green_cue(H=31.0, A=111)",clean_round_shape
+6,155,94,80,82,ORANGE,0.9587,16.64,242.20,160.0,199.0,0.8881,0.9839,"orange_cue(H=16.6, S=242, B=199)",clean_round_shape
+7,360,114,84,124,APPLE,0.8195,27.77,186.22,113.0,182.0,0.4977,0.8364,"green_cue(H=27.8, A=113)",low_solidity(0.84)
+8,239,121,66,63,APPLE,0.9092,6.79,180.30,173.0,168.0,0.7132,0.9313,"red_cue(H=6.8, B=168)",moderate_shape
+9,110,158,72,73,APPLE,0.8903,10.73,164.15,159.0,172.0,0.7792,0.9587,"red_cue(H=10.7, B=172)",clean_round_shape
+10,288,163,79,79,ORANGE,0.9692,17.40,241.66,154.0,200.0,0.8871,0.9815,"orange_cue(H=17.4, S=242, B=200)",clean_round_shape
+11,180,174,82,74,APPLE,0.9079,28.89,186.26,113.0,190.0,0.7604,0.9563,"green_cue(H=28.9, A=113)",clean_round_shape
+12,237,232,78,79,ORANGE,0.9832,18.47,240.12,151.0,201.0,0.8835,0.9841,"orange_cue(H=18.5, S=240, B=201)",clean_round_shape
+13,336,233,66,68,APPLE,0.9075,10.81,151.13,151.0,166.0,0.8636,0.9776,"red_cue(H=10.8, B=166)",clean_round_shape
+14,143,237,82,85,ORANGE,0.9446,16.91,227.72,156.0,198.0,0.8848,0.9838,"orange_cue(H=16.9, S=228, B=198)",clean_round_shape
