@@ -1,5 +1,3 @@
-"""Entry point for Task 2 (Stages A, B, C, D1, D2 Rule-Based Classification & E)."""
-
 import argparse
 from pathlib import Path
 import sys
